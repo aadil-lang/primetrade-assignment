@@ -1,0 +1,26 @@
+==================================================
+Timestamp : 2026-08-03 16:13:59
+Order Type: MARKET
+Symbol    : BTCUSDT
+Side      : BUY
+Quantity  : 0.001
+
+Request:
+{
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.001
+}
+
+Response:
+Order ID      : N/A
+Status        : FAILED
+Executed Qty  : N/A
+Average Price : N/A
+
+Result: FAILED - OrderPlacementException: Binance API error [-2014]: API-key format invalid.
+
+Exception Details:
+bot.exceptions.OrderPlacementException: Binance API error [-2014]: API-key format invalid.
+==================================================

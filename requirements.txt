@@ -1,0 +1,6 @@
+python-binance==1.0.19
+python-dotenv==1.0.1
+
+# Optional — enables coloured Rich terminal output in cli.py.
+# The CLI falls back to plain text automatically if this is not installed.
+rich>=13.0.0

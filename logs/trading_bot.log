@@ -1,0 +1,72 @@
+2026-08-03 14:59:20 | INFO     | trading_bot | Logging initialised — level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 14:59:20 | INFO     | trading_bot.bot.orders | Test INFO record from bot.orders
+2026-08-03 14:59:20 | ERROR    | trading_bot.bot.orders | Test ERROR record from bot.orders
+2026-08-03 15:01:51 | INFO     | trading_bot | Logging initialised — level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 15:04:27 | INFO     | trading_bot | Logging initialised — level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | MARKET order placed — order_id=111111 status=FILLED executed_qty=0.001 avg_price=65000.00
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=SELL quantity=0.001
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | MARKET order placed — order_id=111111 status=FILLED executed_qty=0.001 avg_price=65000.00
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | Placing LIMIT order — symbol=ETHUSDT side=SELL quantity=0.5 price=2000.0 tif=GTC
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | LIMIT order placed — order_id=222222 status=NEW price=2000.0 tif=GTC
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | Placing LIMIT order — symbol=ETHUSDT side=BUY quantity=0.5 price=2000.0 tif=IOC
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | LIMIT order placed — order_id=222222 status=NEW price=2000.0 tif=GTC
+2026-08-03 15:04:27 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:04:27 | ERROR    | trading_bot.bot.orders | Insufficient margin — symbol=BTCUSDT side=BUY quantity=0.001 | Binance code=-2019 message=Margin insufficient.
+2026-08-03 15:04:58 | INFO     | trading_bot | Logging initialised — level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 15:04:58 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:04:58 | ERROR    | trading_bot.bot.orders | Insufficient margin — symbol=BTCUSDT side=BUY quantity=0.001 | Binance code=-2019 message=Margin insufficient.
+2026-08-03 15:04:58 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:04:58 | ERROR    | trading_bot.bot.orders | Binance API error — code=-1121 message=Invalid symbol. | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:04:58 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:04:58 | ERROR    | trading_bot.bot.orders | Binance request error (network/connectivity) — Connection timeout | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:04:58 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:04:58 | ERROR    | trading_bot.bot.orders | Unexpected error during order placement — RuntimeError: unexpected crash | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:04:58 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:04:58 | ERROR    | trading_bot.bot.orders | Insufficient margin — symbol=BTCUSDT side=BUY quantity=0.001 | Binance code=-2019 message=Margin insufficient.
+2026-08-03 15:09:07 | INFO     | trading_bot | Logging initialised — level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | MARKET order placed — order_id=9001 status=FILLED executed_qty=0.001 avg_price=65000.50
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | Placing LIMIT order — symbol=ETHUSDT side=SELL quantity=0.5 price=2000.0 tif=GTC
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | LIMIT order placed — order_id=9002 status=NEW price=2000.0 tif=GTC
+2026-08-03 15:09:07 | WARNING  | trading_bot.cli | Validation failed: Invalid symbol 'btcusdt'. Symbol must consist of uppercase letters/digits and end with 'USDT' (e.g. 'BTCUSDT', 'ETHUSDT'). | detail={'field': 'symbol', 'value': 'btcusdt'}
+2026-08-03 15:09:07 | WARNING  | trading_bot.cli | Validation failed: A price is required for LIMIT orders. | detail={'field': 'price', 'value': None, 'order_type': 'LIMIT'}
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:09:07 | ERROR    | trading_bot.bot.orders | Insufficient margin — symbol=BTCUSDT side=BUY quantity=0.001 | Binance code=-2019 message=Margin insufficient.
+2026-08-03 15:09:07 | ERROR    | trading_bot.cli | Insufficient balance: Insufficient margin to place order: Margin insufficient.
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:09:07 | ERROR    | trading_bot.bot.orders | Binance API error — code=-1121 message=Invalid symbol. | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:09:07 | ERROR    | trading_bot.cli | Order error: Binance API error [-1121]: Invalid symbol. | detail={'binance_code': -1121, 'binance_message': 'Invalid symbol.', 'params': {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}}
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:09:07 | ERROR    | trading_bot.bot.orders | Binance request error (network/connectivity) — timeout | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:09:07 | ERROR    | trading_bot.cli | Order error: Network error communicating with Binance: timeout | detail={'params': {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}}
+2026-08-03 15:09:07 | ERROR    | trading_bot.cli | Client initialisation failed: No API key
+2026-08-03 15:09:07 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:09:07 | ERROR    | trading_bot.bot.orders | Unexpected error during order placement — RuntimeError: boom | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:09:07 | ERROR    | trading_bot.cli | Order error: Unexpected error during order placement: boom | detail={'params': {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}}
+2026-08-03 15:09:35 | INFO     | trading_bot | Logging initialised — level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 15:14:26 | INFO     | trading_bot | Logging initialised — level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 15:14:26 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:14:26 | ERROR    | trading_bot.bot.orders | Insufficient margin -- symbol=BTCUSDT side=BUY quantity=0.001 | Binance code=-2019 message=Margin insufficient.
+2026-08-03 15:14:26 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:14:26 | ERROR    | trading_bot.bot.orders | Binance API error -- code=-1121 message=Invalid symbol. | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:14:26 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:14:26 | ERROR    | trading_bot.bot.orders | Binance connection error (network/connectivity) -- timeout | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:14:26 | INFO     | trading_bot.bot.orders | Placing MARKET order — symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 15:14:26 | ERROR    | trading_bot.bot.orders | Binance connection error (network/connectivity) -- DNS failure | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 15:14:26 | ERROR    | trading_bot.cli | Connection error: Network error communicating with Binance: DNS failure | detail={'params': {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}}
+2026-08-03 15:14:26 | ERROR    | trading_bot.cli | Client initialisation failed: No API key
+2026-08-03 16:13:20 | INFO     | trading_bot | Logging initialised -- level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 16:13:20 | ERROR    | trading_bot.__main__ | Unexpected error during client init: BINANCE_API_KEY is not set. Copy .env.example to .env and add your key.
+2026-08-03 16:13:31 | INFO     | trading_bot | Logging initialised -- level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 16:13:31 | ERROR    | trading_bot.__main__ | Unexpected error during client init: BINANCE_API_KEY is not set. Copy .env.example to .env and add your key.
+2026-08-03 16:13:57 | INFO     | trading_bot | Logging initialised -- level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 16:13:59 | INFO     | trading_bot.bot.client | Binance client successfully initialised and connected.
+2026-08-03 16:13:59 | INFO     | trading_bot.bot.orders | Placing MARKET order -- symbol=BTCUSDT side=BUY quantity=0.001
+2026-08-03 16:13:59 | ERROR    | trading_bot.bot.orders | Binance API error -- code=-2014 message=API-key format invalid. | elapsed=303.47ms | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-08-03 16:13:59 | ERROR    | trading_bot.__main__ | Order placement error: Binance API error [-2014]: API-key format invalid. | detail={'binance_code': -2014, 'binance_message': 'API-key format invalid.', 'params': {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}}
+2026-08-03 16:14:12 | INFO     | trading_bot | Logging initialised -- level=INFO, file=D:\Primetrade.ai\trading_bot\logs\trading_bot.log
+2026-08-03 16:14:13 | INFO     | trading_bot.bot.client | Binance client successfully initialised and connected.
+2026-08-03 16:14:13 | INFO     | trading_bot.bot.orders | Placing LIMIT order -- symbol=ETHUSDT side=SELL quantity=0.5 price=2000.0 tif=GTC
+2026-08-03 16:14:14 | ERROR    | trading_bot.bot.orders | Binance API error -- code=-2014 message=API-key format invalid. | elapsed=215.54ms | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'price': 2000.0, 'timeInForce': 'GTC'}
+2026-08-03 16:14:14 | ERROR    | trading_bot.__main__ | Order placement error: Binance API error [-2014]: API-key format invalid. | detail={'binance_code': -2014, 'binance_message': 'API-key format invalid.', 'params': {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'price': 2000.0, 'timeInForce': 'GTC'}}

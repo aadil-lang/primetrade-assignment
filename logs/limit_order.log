@@ -1,0 +1,29 @@
+==================================================
+Timestamp : 2026-08-03 16:14:14
+Order Type: LIMIT
+Symbol    : ETHUSDT
+Side      : SELL
+Quantity  : 0.5
+Price     : 2000.0
+
+Request:
+{
+  "symbol": "ETHUSDT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "quantity": 0.5,
+  "price": 2000.0,
+  "timeInForce": "GTC"
+}
+
+Response:
+Order ID      : N/A
+Status        : FAILED
+Executed Qty  : N/A
+Average Price : N/A
+
+Result: FAILED - OrderPlacementException: Binance API error [-2014]: API-key format invalid.
+
+Exception Details:
+bot.exceptions.OrderPlacementException: Binance API error [-2014]: API-key format invalid.
+==================================================
